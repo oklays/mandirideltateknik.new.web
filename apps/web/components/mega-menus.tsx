@@ -114,7 +114,7 @@ export function ProdukMegaMenu() {
                 <h4 className="text-sm font-bold uppercase tracking-wider text-bms-secondary border-l-2 border-primary pl-2">{cat.title}</h4>
                 <div className="flex flex-col gap-3">
                   {cat.items.map((item, j) => (
-                    <Link key={j} href={`/products/${item.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`} className="group/item flex items-center gap-2 text-sm text-bms-primary hover:text-primary transition-colors">
+                    <Link key={j} href={`/products/${item.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}`} className="group/item flex items-center gap-2 text-sm text-bms-primary hover:text-primary transition-colors">
                       <span className="text-primary/40 group-hover/item:text-primary transition-colors text-lg leading-none mt-[2px]">›</span>
                       <span>{item}</span>
                     </Link>
