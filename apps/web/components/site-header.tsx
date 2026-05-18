@@ -78,9 +78,25 @@ export function SiteHeader() {
           <Link className="py-2 text-sm font-medium text-bms-secondary hover:text-primary transition-colors" href="/about" onClick={() => setIsMobileMenuOpen(false)}>
             Tentang
           </Link>
-          <Link className="py-2 text-sm font-medium text-bms-secondary hover:text-primary transition-colors" href="/services" onClick={() => setIsMobileMenuOpen(false)}>
-            Layanan
-          </Link>
+          <div className="flex flex-col gap-2 py-2">
+            <Link className="text-sm font-medium text-bms-secondary hover:text-primary transition-colors" href="/services" onClick={() => setIsMobileMenuOpen(false)}>
+              Layanan
+            </Link>
+            <div className="flex flex-col gap-2 pl-4 border-l-2 border-bms-divider ml-2">
+              <Link className="text-xs text-bms-secondary hover:text-primary transition-colors" href="/services/supplier-pompa-industri" onClick={() => setIsMobileMenuOpen(false)}>
+                Supplier Pompa Industri
+              </Link>
+              <Link className="text-xs text-bms-secondary hover:text-primary transition-colors" href="/services/servis-pompa-industri" onClick={() => setIsMobileMenuOpen(false)}>
+                Jasa Servis dan Perbaikan
+              </Link>
+              <Link className="text-xs text-bms-secondary hover:text-primary transition-colors" href="/services/electrical-panel-dan-dinamo" onClick={() => setIsMobileMenuOpen(false)}>
+                Electrical Panel & Dinamo
+              </Link>
+              <Link className="text-xs text-bms-secondary hover:text-primary transition-colors" href="/services/fire-hydrant-system" onClick={() => setIsMobileMenuOpen(false)}>
+                Fire Hydrant System
+              </Link>
+            </div>
+          </div>
           <Link className="py-2 text-sm font-medium text-bms-secondary hover:text-primary transition-colors" href="/products" onClick={() => setIsMobileMenuOpen(false)}>
             Produk
           </Link>

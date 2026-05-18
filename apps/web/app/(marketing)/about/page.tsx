@@ -46,6 +46,26 @@ export default async function AboutPage() {
           title="Mitra Teknis Terpercaya untuk Sistem Pompa & Fluida Industri"
         />
 
+        {/* Stats Bar */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 py-8 border-y border-bms-divider">
+          <div className="text-center space-y-2">
+            <p className="text-4xl md:text-5xl font-display font-bold text-primary">17+</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-bms-secondary">Tahun Pengalaman</p>
+          </div>
+          <div className="text-center space-y-2">
+            <p className="text-4xl md:text-5xl font-display font-bold text-primary">250+</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-bms-secondary">Proyek Selesai</p>
+          </div>
+          <div className="text-center space-y-2">
+            <p className="text-4xl md:text-5xl font-display font-bold text-primary">10+</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-bms-secondary">Brand Mitra</p>
+          </div>
+          <div className="text-center space-y-2">
+            <p className="text-4xl md:text-5xl font-display font-bold text-primary">25+</p>
+            <p className="text-xs uppercase tracking-[0.2em] text-bms-secondary">Teknisi Ahli</p>
+          </div>
+        </div>
+
         <div className="grid gap-8 md:grid-cols-[1.1fr_0.9fr]">
           <div className="space-y-8">
             <Card className="space-y-5 p-8">
@@ -80,6 +100,49 @@ export default async function AboutPage() {
                 <li className="flex gap-2"><CheckCircle2 className="h-5 w-5 text-primary shrink-0" /> Membantu klien menekan angka downtime operasional.</li>
               </ul>
             </Card>
+
+            {/* Timeline */}
+            <Card className="p-8 border-bms-divider">
+              <h3 className="font-display text-2xl uppercase tracking-[0.08em] text-bms-primary mb-8">Perjalanan Kami</h3>
+              <div className="space-y-6 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-bms-divider before:to-transparent">
+                <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                  <div className="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-slate-100 text-bms-primary font-bold text-xs shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                    2009
+                  </div>
+                  <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded border border-bms-divider bg-white shadow-sm">
+                    <span className="font-bold text-primary block mb-1 text-sm">Berdiri</span>
+                    <span className="text-sm text-bms-secondary">Memulai layanan perbaikan pompa, electrical panel dan gulung dinamo motor industri.</span>
+                  </div>
+                </div>
+                <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                  <div className="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-slate-100 text-bms-primary font-bold text-xs shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                    2015
+                  </div>
+                  <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded border border-bms-divider bg-white shadow-sm">
+                    <span className="font-bold text-primary block mb-1 text-sm">Ekspansi Supplier</span>
+                    <span className="text-sm text-bms-secondary">Menjadi supplier pompa industri multi-brand terpercaya.</span>
+                  </div>
+                </div>
+                <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                  <div className="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-slate-100 text-bms-primary font-bold text-xs shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                    2020
+                  </div>
+                  <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded border border-bms-divider bg-white shadow-sm">
+                    <span className="font-bold text-primary block mb-1 text-sm">Fire Hydrant</span>
+                    <span className="text-sm text-bms-secondary">Membuka divisi instalasi dan pengadaan Fire Hydrant System.</span>
+                  </div>
+                </div>
+                <div className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                  <div className="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white bg-primary text-white font-bold text-xs shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+                    2024
+                  </div>
+                  <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded border border-bms-divider bg-white shadow-sm">
+                    <span className="font-bold text-primary block mb-1 text-sm">Transformasi Digital</span>
+                    <span className="text-sm text-bms-secondary">Memperluas jangkauan layanan secara online untuk klien B2B.</span>
+                  </div>
+                </div>
+              </div>
+            </Card>
           </div>
 
           <div className="grid gap-6">
@@ -101,6 +164,27 @@ export default async function AboutPage() {
               <p className="text-sm leading-7 text-bms-secondary">
                 Didukung oleh tim engineer yang berpengalaman di lapangan. Kami bukan sekadar tim sales yang membagikan katalog, melainkan partner teknis yang akan membantu menghitung kebutuhan kapasitas (head & flow) dan memberikan rekomendasi tepat guna.
               </p>
+            </Card>
+
+            {/* Legal Badge */}
+            <Card className="space-y-4 p-6 bg-[#0d2a45] text-white">
+              <div className="flex items-center gap-3 mb-2">
+                <ShieldCheck className="h-6 w-6 text-cta" />
+                <h3 className="font-display text-lg uppercase tracking-[0.08em]">Legalitas Perusahaan</h3>
+              </div>
+              <p className="text-sm leading-7 text-white/80">
+                PT Mandiri Delta Teknik adalah entitas bisnis resmi yang terdaftar secara legal, memudahkan proses vendor registration dan procurement perusahaan Anda.
+              </p>
+              <div className="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
+                <div>
+                  <p className="text-xs text-white/50 uppercase tracking-wider mb-1">Badan Usaha</p>
+                  <p className="font-semibold text-sm">PT (Perseroan Terbatas)</p>
+                </div>
+                <div>
+                  <p className="text-xs text-white/50 uppercase tracking-wider mb-1">Status</p>
+                  <p className="font-semibold text-sm text-cta">Aktif & Terdaftar</p>
+                </div>
+              </div>
             </Card>
           </div>
         </div>
@@ -139,6 +223,19 @@ export default async function AboutPage() {
               <span className="px-3 py-1 rounded-full border border-bms-divider bg-slate-50 text-xs font-bold text-bms-primary">Bogor & Depok</span>
             </div>
           </Card>
+        </div>
+
+        {/* Brand Logos Strip */}
+        <div className="py-12 border-t border-bms-divider">
+          <p className="text-center text-sm font-semibold uppercase tracking-widest text-bms-secondary mb-8">Brand Tersedia & Didukung</p>
+          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+            <span className="font-display text-3xl font-extrabold tracking-wider text-bms-primary">EBARA</span>
+            <span className="font-display text-3xl font-bold tracking-widest text-bms-primary">GRUNDFOS</span>
+            <span className="font-display text-4xl font-black italic tracking-tighter text-bms-primary">CNP</span>
+            <span className="font-display text-3xl font-extrabold tracking-widest text-bms-primary">KSB</span>
+            <span className="font-display text-3xl font-bold tracking-wider text-bms-primary">TSURUMI</span>
+            <span className="font-display text-3xl font-bold tracking-widest text-bms-primary">LEO</span>
+          </div>
         </div>
       </Shell>
     </main>

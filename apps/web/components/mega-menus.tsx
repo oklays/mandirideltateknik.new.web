@@ -13,31 +13,31 @@ export function LayananMegaMenu() {
       title: "Supplier Pompa Industri",
       desc: "Ready Stock Berbagai Macam Brand Pompa Air Industri",
       icon: ShoppingCart,
-      href: "/services",
+      href: "/services/supplier-pompa-industri",
     },
     {
       title: "Jasa Servis dan Perbaikan",
       desc: "Jasa Servis dan Perbaikan Pompa, Electrical Panel dan Dinamo Motor",
       icon: Wrench,
-      href: "/services",
+      href: "/services/servis-pompa-industri",
     },
     {
       title: "Electrical Panel",
       desc: "Perakitan Electrical Panel Berbagai Macam Fungsi",
       icon: Zap,
-      href: "/services",
+      href: "/services/electrical-panel-dan-dinamo",
     },
     {
       title: "Supplier / Distributor Dinamo motor",
       desc: "Ready Stock Berbagai Macam Brand Dinamo Motor",
       icon: Magnet,
-      href: "/services",
+      href: "/services/electrical-panel-dan-dinamo",
     },
     {
       title: "Fire Hydrant System",
       desc: "Mendukung Pengadaan Fire Hydrant, Servis Overhoul dan Aksesoris Hydrant",
       icon: Droplet,
-      href: "/services",
+      href: "/services/fire-hydrant-system",
     },
   ];
 

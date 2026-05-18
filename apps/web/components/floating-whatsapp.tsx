@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import * as gtag from "../lib/gtag";
 
@@ -14,7 +15,25 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
+const CloseIcon = ({ className }: { className?: string }) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    className={className}
+  >
+    <line x1="18" y1="6" x2="6" y2="18" />
+    <line x1="6" y1="6" x2="18" y2="18" />
+  </svg>
+);
+
 export function FloatingWhatsApp() {
+  const [isOpen, setIsOpen] = useState(false);
+
   const trackClick = (name: string, phone: string) => {
     // Push to GTM dataLayer so Custom Event trigger fires in GTM
     if (typeof window !== "undefined" && (window as any).dataLayer) {
@@ -36,41 +55,95 @@ export function FloatingWhatsApp() {
   };
 
   return (
-    <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
-      <div className="animate-fade-in-up rounded-lg bg-white p-3 shadow-lg border border-bms-divider text-xs font-medium text-bms-secondary">
-        Butuh bantuan? Chat kami!
-      </div>
-      <Link
-        id="whatsapp-se-1"
-        href="https://wa.me/6289652480933"
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={() => trackClick("Sales Engineering 1", "6289652480933")}
-        className="group flex items-center justify-end gap-3"
+    <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+      {/* Popover */}
+      <div
+        className={`transform transition-all duration-300 origin-bottom-right ${isOpen ? "scale-100 opacity-100" : "scale-0 opacity-0 pointer-events-none"
+          } mb-2 w-[320px] overflow-hidden rounded-t-xl rounded-bl-xl bg-white shadow-[0_10px_40px_-10px_rgba(0,0,0,0.2)] border border-gray-100`}
       >
-        <span className="scale-0 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-300 origin-right bg-white text-bms-primary text-xs font-semibold px-3 py-1.5 rounded-lg shadow-md border border-bms-divider">
-          Sales Engineering 1
-        </span>
-        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg hover:scale-110 transition-transform">
-          <WhatsAppIcon className="h-6 w-6" />
+        {/* Header */}
+        <div className="bg-[#25D366] p-5 flex items-center gap-4 text-white">
+          <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center">
+            <WhatsAppIcon className="h-10 w-10" />
+          </div>
+          <div>
+            <h3 className="font-bold text-[15px]">Ada Yang Bisa Dibantu?</h3>
+            <p className="text-xs text-white/90 mt-1">Silahkan Hubungi Tim Ahli Kami !</p>
+          </div>
         </div>
-      </Link>
 
-      <Link
-        id="whatsapp-se-2"
-        href="https://wa.me/6285811111856"
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={() => trackClick("Sales Engineering 2", "6285811111856")}
-        className="group flex items-center justify-end gap-3"
-      >
-        <span className="scale-0 opacity-0 group-hover:scale-100 group-hover:opacity-100 transition-all duration-300 origin-right bg-white text-bms-primary text-xs font-semibold px-3 py-1.5 rounded-lg shadow-md border border-bms-divider">
-          Sales Engineering 2
-        </span>
-        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg hover:scale-110 transition-transform">
-          <WhatsAppIcon className="h-6 w-6" />
+        {/* Body */}
+        <div className="p-5 bg-gray-50/50">
+          <p className="text-[11px] text-gray-500 mb-4">Tim Kami Akan Segera Membantu Kebutuhanmu</p>
+
+          <div className="space-y-3">
+            <Link
+              id="whatsapp-se-1"
+              href="https://wa.me/6289652480933"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackClick("Technical Support", "6289652480933")}
+              className="flex items-center gap-4 rounded-lg bg-white p-3 shadow-sm border-l-2 border-l-[#25D366] hover:shadow-md transition-all group border-y border-y-transparent border-r border-r-transparent hover:border-y-gray-100 hover:border-r-gray-100"
+            >
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-gray-100 text-[#25D366] transition-colors">
+                <WhatsAppIcon className="h-6 w-6" />
+              </div>
+              <div className="flex-grow">
+                <p className="text-[13px] font-bold text-gray-700">Sales Engineering</p>
+                <p className="text-[11px] text-gray-400 mt-0.5">Sales Engineering</p>
+              </div>
+              <div className="text-[#25D366] mr-1">
+                <WhatsAppIcon className="h-5 w-5" />
+              </div>
+            </Link>
+
+            <Link
+              id="whatsapp-se-2"
+              href="https://wa.me/6285811111856"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackClick("Sales Engineering", "6285811111856")}
+              className="flex items-center gap-4 rounded-lg bg-white p-3 shadow-sm border-l-2 border-l-[#25D366] hover:shadow-md transition-all group border-y border-y-transparent border-r border-r-transparent hover:border-y-gray-100 hover:border-r-gray-100"
+            >
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-gray-100 text-[#25D366] transition-colors">
+                <WhatsAppIcon className="h-6 w-6" />
+              </div>
+              <div className="flex-grow">
+                <p className="text-[13px] font-bold text-gray-700">Technical Support</p>
+                <p className="text-[11px] text-gray-400 mt-0.5">Technical Support</p>
+              </div>
+              <div className="text-[#25D366] mr-1">
+                <WhatsAppIcon className="h-5 w-5" />
+              </div>
+            </Link>
+          </div>
         </div>
-      </Link>
+      </div>
+
+      {/* Floating Button Area */}
+      <div className="flex items-center gap-4">
+        <div
+          className={`hidden sm:block rounded-lg bg-white px-4 py-2.5 shadow-lg border border-gray-100 text-xs font-bold text-gray-700 transition-all duration-300 ${isOpen ? "opacity-0 translate-x-4 pointer-events-none" : "opacity-100 translate-x-0"
+            }`}
+        >
+          Butuh bantuan? Chat kami!
+        </div>
+
+        {/* Floating Button */}
+        <button
+          onClick={() => setIsOpen(!isOpen)}
+          className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_4px_12px_rgba(37,211,102,0.4)] hover:scale-105 transition-transform duration-300 z-50 relative focus:outline-none"
+          aria-label="Toggle WhatsApp Menu"
+        >
+          <div className={`absolute transition-all duration-300 ease-in-out ${isOpen ? 'rotate-90 scale-0 opacity-0' : 'rotate-0 scale-100 opacity-100'}`}>
+            <WhatsAppIcon className="h-7 w-7" />
+          </div>
+          <div className={`absolute transition-all duration-300 ease-in-out ${isOpen ? 'rotate-0 scale-100 opacity-100' : '-rotate-90 scale-0 opacity-0'}`}>
+            <CloseIcon className="h-6 w-6" />
+          </div>
+        </button>
+      </div>
     </div>
   );
 }
+
