@@ -97,7 +97,7 @@ export function FloatingWhatsApp() {
   return (
     <div
       ref={containerRef}
-      className="fixed right-4 top-24 z-50 flex flex-col items-end gap-4 sm:right-6 sm:top-28"
+      className="fixed bottom-4 right-4 z-50 flex flex-col-reverse items-end gap-4 sm:bottom-6 sm:right-6"
       onBlur={(event) => {
         if (!event.currentTarget.contains(event.relatedTarget)) {
           setIsOpen(false);
@@ -126,9 +126,9 @@ export function FloatingWhatsApp() {
           id={panelId}
           role="dialog"
           aria-labelledby={titleId}
-          className="relative w-[380px] max-w-[calc(100vw-2rem)] rounded-[24px] border border-green-200 bg-[#fcfdff] shadow-[0_20px_60px_-12px_rgba(31,42,68,0.24)] before:absolute before:-top-2 before:right-8 before:h-4 before:w-4 before:rotate-45 before:border-l before:border-t before:border-green-200 before:bg-[#fcfdff]"
+          className="relative w-[380px] max-w-[calc(100vw-2rem)] rounded-[24px] border border-green-200 bg-[#fcfdff] shadow-[0_20px_60px_-12px_rgba(31,42,68,0.24)] before:absolute before:-bottom-2 before:right-8 before:h-4 before:w-4 before:rotate-45 before:border-b before:border-r before:border-green-200 before:bg-[#fcfdff]"
         >
-          <div className="relative max-h-[calc(100dvh-12rem)] overflow-y-auto overscroll-contain rounded-[24px] p-4 sm:max-h-[calc(100dvh-13rem)] sm:p-5">
+          <div className="relative max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain rounded-[24px] p-4 sm:max-h-[calc(100dvh-9rem)] sm:p-5">
             <div className="mb-4 flex items-start gap-3 border-b border-slate-100 pb-4">
               <span aria-hidden="true" className="mt-2 h-3 w-3 shrink-0 rounded-full bg-[#16c85e] ring-4 ring-green-100" />
               <div className="min-w-0 flex-1">
