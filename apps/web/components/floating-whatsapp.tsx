@@ -19,21 +19,15 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
 
 const contacts = [
   {
-    id: "whatsapp-sales-engineer-1",
-    name: "Sales Engineer 1",
-    phone: "6285220524098",
-    description: "Konsultasi penawaran & produk",
-  },
-  {
     id: "whatsapp-se-1",
     name: "Technical Support",
-    phone: "6289652480933",
+    phone: "6281291985563",
     description: "Bantuan teknis & spesifikasi",
   },
   {
     id: "whatsapp-se-2",
-    name: "Sales Engineering 2",
-    phone: "6285811111856",
+    name: "Sales Engineering",
+    phone: "6281217241737",
     description: "Konsultasi penawaran & produk",
   },
 ];
